@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # aplikacje_mobilne
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# aplikacje-mobilne
+Projekt na zaliczenie przedmiotu aplikacje mobilne
+>>>>>>> 2fee60582e47e591d77f41187987cf8a75a1ef27
