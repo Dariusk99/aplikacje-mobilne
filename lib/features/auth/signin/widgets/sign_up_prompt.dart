@@ -29,7 +29,7 @@ class SignUpPrompt extends StatelessWidget {
               tapTargetSize: MaterialTapTargetSize.shrinkWrap,
             ),
             child: const Text(
-              'Sign up',
+              'Sign Up',
               style: TextStyle(
                 fontFamily: 'Inter',
                 color: AppColors.primaryColor,

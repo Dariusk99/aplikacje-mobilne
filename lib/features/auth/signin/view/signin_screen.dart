@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
-import 'package:aplikacje_mobilne/features/auth/signup/signup_screen.dart';
+import 'package:aplikacje_mobilne/features/auth/signup/view/signup_screen.dart';
 
-import '../widgets/email_text_field.dart';
+import '../widgets/email_user_text_field.dart';
 import '../widgets/forget_password_prompt.dart';
 import '../widgets/password_text_field.dart';
 import '../widgets/sign_up_prompt.dart';
@@ -63,7 +63,7 @@ class _SignInScreenState extends State<SignInScreen> {
 
                       const SizedBox(height: 46),
 
-                      EmailTextField(controller: _emailController),
+                      EmailUserTextField(controller: _emailController),
 
                       const SizedBox(height: 40),
 

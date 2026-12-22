@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'auth_text_field.dart';
+import '../../signin/widgets/auth_text_field.dart';
 
 class EmailTextField extends StatelessWidget {
   final TextEditingController controller;
@@ -11,8 +11,8 @@ class EmailTextField extends StatelessWidget {
   Widget build(BuildContext context) {
     return AuthTextField(
       controller: controller,
-      hintText: 'Email or user name',
-      prefixIcon: Icons.person_outline,
+      hintText: 'Email',
+      prefixIcon: Icons.email_outlined,
       textShadow: true,
     );
   }

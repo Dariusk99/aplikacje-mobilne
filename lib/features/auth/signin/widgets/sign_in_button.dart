@@ -23,7 +23,7 @@ class SignInButton extends StatelessWidget {
           ),
         ),
         child: const Text(
-          'Sign in',
+          'Sign In',
           style: TextStyle(
             fontFamily: 'Inter',
             fontSize: 15,
