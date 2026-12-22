@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'features/auth/view/signin_screen.dart';
+import 'features/auth/signin/view/signin_screen.dart';
 
 void main() {
   runApp(const MyApp());
