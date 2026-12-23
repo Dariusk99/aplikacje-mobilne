@@ -16,4 +16,11 @@ class AuthService {
 
     return _userRepository.save(user);
   }
+
+  Future<User?> authenticate(String login, String password) async {
+    return _userRepository.findByLoginAndPassword(
+      login,
+      password,
+    );
+  }
 }

@@ -44,8 +44,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
     if (_passwordController.text != _confirmPasswordController.text) {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
-          content: Text('Passwords do not match'),
-          backgroundColor: Colors.black,
+          content: Text('Passwords do not match')
         ),
       );
       return;

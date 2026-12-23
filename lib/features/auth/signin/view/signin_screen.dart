@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 
 import 'package:aplikacje_mobilne/features/auth/signup/view/signup_screen.dart';
 
+import '../../../home/view/home_screen.dart';
 import '../widgets/email_user_text_field.dart';
 import '../widgets/forget_password_prompt.dart';
 import '../widgets/password_text_field.dart';
@@ -25,8 +26,29 @@ class _SignInScreenState extends State<SignInScreen> {
   final TextEditingController _emailController = TextEditingController();
   final TextEditingController _passwordController = TextEditingController();
 
-  void _signIn() {
-    return;
+  Future<void> _signIn() async {
+    final user = await widget.authViewModel.signIn(
+      _emailController.text,
+      _passwordController.text,
+    );
+
+    if (!mounted) return;
+
+    if (user == null) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('Invalid login or password'),
+        ),
+      );
+
+      return;
+    }
+
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute<void>(
+        builder: (_) => const HomeScreen(),
+      ),
+    );
   }
 
   void _signUp() {

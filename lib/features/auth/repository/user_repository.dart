@@ -46,4 +46,26 @@ class UserRepository {
 
     return result.isNotEmpty;
   }
+
+  Future<User?> findByLoginAndPassword(String login, String password) async {
+    final database = await _appDatabase.database;
+
+    final result = await database.query(
+      'users',
+      where: '(username = ? OR email = ?) AND password = ?',
+      whereArgs: [login, login, password],
+      limit: 1,
+    );
+
+    if (result.isEmpty) return null;
+
+    final row = result.first;
+
+    return User(
+      id: row['id'] as int,
+      username: row['username'] as String,
+      email: row['email'] as String,
+      password: row['password'] as String,
+    );
+  }
 }
