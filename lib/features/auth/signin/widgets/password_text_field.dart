@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'auth_text_field.dart';
+import '../../shared/widgets/auth_text_field.dart';
 
 class PasswordTextField extends StatelessWidget {
   final TextEditingController controller;
