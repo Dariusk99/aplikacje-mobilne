@@ -1,3 +1,4 @@
+import 'package:aplikacje_mobilne/features/auth/viewmodel/auth_view_model.dart';
 import 'package:flutter/material.dart';
 
 import 'package:aplikacje_mobilne/features/auth/signup/view/signup_screen.dart';
@@ -12,7 +13,9 @@ import '../widgets/sign_in_title.dart';
 import '../widgets/social_login_section.dart';
 
 class SignInScreen extends StatefulWidget {
-  const new({super.key});
+  const new({required this.authViewModel, super.key});
+
+  final AuthViewModel authViewModel;
 
   @override
   State<SignInScreen> createState() => _SignInScreenState();
@@ -28,7 +31,7 @@ class _SignInScreenState extends State<SignInScreen> {
 
   void _signUp() {
     Navigator.of(context)
-        .push(MaterialPageRoute<void>(builder: (_) => const SignUpScreen()));
+        .push(MaterialPageRoute<void>(builder: (_) => SignUpScreen(authViewModel: widget.authViewModel)));
   }
 
   @override
